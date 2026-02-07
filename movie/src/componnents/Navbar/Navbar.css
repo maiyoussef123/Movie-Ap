@@ -1,0 +1,22 @@
+.cl-danger {
+  color: #e74c3c; /* أحمر افتراضي */
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.cl-primary {
+  color: #3498db; /* أزرق افتراضي */
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+/* لما المستخدم يضغط أو العنصر يكون active */
+.cl-primary:active,
+.cl-primary.active,
+.cl-danger:active,
+.cl-danger.active {
+  color: #e74c3c; /* يتحول لأحمر عند الضغط */
+}
+.cl-primary:hover {
+  color: #2980b9; /* أزرق أغمق عند المرور */
+}

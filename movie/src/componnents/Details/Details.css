@@ -1,0 +1,12 @@
+.details-page {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  background-color: #111; /* fallback لو backdrop مش موجود */
+}
+
+.details-overlay {
+  min-height: 100vh;
+  background: linear-gradient(to right, rgba(0,0,0,.95), rgba(0,0,0,.6));
+  padding-top: 50px;
+}

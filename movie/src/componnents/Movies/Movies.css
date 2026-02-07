@@ -1,0 +1,69 @@
+.movie-card {
+  cursor: pointer;
+}
+
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.card-img-wrapper img {
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.card-img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.9), transparent);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px;
+  transition: opacity 0.3s ease;
+}
+
+.card-img-wrapper:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h6 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.overlay span {
+  font-size: 13px;
+  color: #f5c518;
+}
+
+/* Rating badge */
+.rate-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.rate-high {
+  background: #21d07a;
+}
+
+.rate-medium {
+  background: #d2d531;
+  color: #000;
+}
+
+.rate-low {
+  background: #db2360;
+}
